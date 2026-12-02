@@ -1,5 +1,7 @@
 # flutter-architecture-blueprint
 
+[![CI](https://github.com/Sayed-Shalan/flutter-architecture-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/Sayed-Shalan/flutter-architecture-blueprint/actions/workflows/ci.yml)
+
 A small booking board that shows how a Flutter app can separate a feature's UI, domain rules, and data sources without a stack of unused layers.
 
 The default build runs offline. The same repository interface has an HTTP implementation for a documented JSON API.
@@ -92,7 +94,7 @@ flutter test
 - No authentication, persistence, or conflict handling on create.
 - Pagination here is page-based and specific to bookings. It is not a reusable paging package.
 - `UnexpectedFailure` has no public message. The UI shows a generic translated string on purpose.
-- CI is defined in `.github/workflows/ci.yml`. This README does not show a status badge until that workflow has passed on GitHub.
+- CI runs format, analyze and test on every push and pull request (`.github/workflows/ci.yml`).
 
 ## License
 
